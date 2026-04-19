@@ -1,0 +1,3234 @@
+{
+  "year": 2023,
+  "meta": {
+    "indexId": "huaxu-hci",
+    "indexName": "华序榜",
+    "indexNameEn": "HUAXU CHINA UNIVERSITY INDEX",
+    "tagline": "中国大学年度榜单 · 2020-2026",
+    "lockVersion": "2026-04-v2",
+    "dimensions": {
+      "research": "科研产出与学术影响",
+      "teaching": "人才培养与课程质量",
+      "faculty": "师资结构与人才密度",
+      "openness": "开放协同与社会服务",
+      "resources": "办学条件与资源效率"
+    },
+    "weights": {
+      "research": 0.28,
+      "teaching": 0.22,
+      "faculty": 0.2,
+      "openness": 0.16,
+      "resources": 0.14
+    },
+    "note": "基于公开信息与统一权重体系整理形成，用于呈现中国大学在 2020-2026 年间的年度排名与变化趋势。",
+    "yearNote": "该年度榜单已完成整理。"
+  },
+  "rows": [
+    {
+      "id": "u1rf8t7b",
+      "name": "北京大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 2,
+      "rank": 1,
+      "score": 100,
+      "dims": {
+        "research": 99.897,
+        "teaching": 99.932,
+        "faculty": 100,
+        "openness": 100,
+        "resources": 100
+      }
+    },
+    {
+      "id": "u1ivlj1f",
+      "name": "清华大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 1,
+      "rank": 2,
+      "score": 99.652,
+      "dims": {
+        "research": 99.574,
+        "teaching": 99.795,
+        "faculty": 99.596,
+        "openness": 99.763,
+        "resources": 99.537
+      }
+    },
+    {
+      "id": "uudm8rw",
+      "name": "浙江大学",
+      "province": "浙江",
+      "region": "mainland",
+      "refAnchor": 3,
+      "rank": 3,
+      "score": 99.372,
+      "dims": {
+        "research": 99.297,
+        "teaching": 99.437,
+        "faculty": 99.391,
+        "openness": 99.374,
+        "resources": 99.389
+      }
+    },
+    {
+      "id": "ulc7cxf",
+      "name": "复旦大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 5,
+      "rank": 4,
+      "score": 99.064,
+      "dims": {
+        "research": 99.1,
+        "teaching": 99.119,
+        "faculty": 99.021,
+        "openness": 98.978,
+        "resources": 99.065
+      }
+    },
+    {
+      "id": "u32w23p",
+      "name": "上海交通大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 4,
+      "rank": 5,
+      "score": 98.664,
+      "dims": {
+        "research": 98.52,
+        "teaching": 98.548,
+        "faculty": 98.766,
+        "openness": 98.937,
+        "resources": 98.678
+      }
+    },
+    {
+      "id": "uio6gqc",
+      "name": "中国科学技术大学",
+      "province": "安徽",
+      "region": "mainland",
+      "refAnchor": 7,
+      "rank": 6,
+      "score": 98.399,
+      "dims": {
+        "research": 98.311,
+        "teaching": 98.269,
+        "faculty": 98.437,
+        "openness": 98.555,
+        "resources": 98.546
+      }
+    },
+    {
+      "id": "u1tyy51z",
+      "name": "南京大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 6,
+      "rank": 7,
+      "score": 98.08,
+      "dims": {
+        "research": 98.091,
+        "teaching": 98.223,
+        "faculty": 98.09,
+        "openness": 97.947,
+        "resources": 97.969
+      }
+    },
+    {
+      "id": "u1lm9q4m",
+      "name": "西安交通大学",
+      "province": "陕西",
+      "region": "mainland",
+      "refAnchor": 10,
+      "rank": 8,
+      "score": 97.762,
+      "dims": {
+        "research": 97.56,
+        "teaching": 97.851,
+        "faculty": 97.786,
+        "openness": 97.918,
+        "resources": 97.813
+      }
+    },
+    {
+      "id": "uw7pkva",
+      "name": "中山大学",
+      "province": "广东",
+      "region": "mainland",
+      "refAnchor": 11,
+      "rank": 9,
+      "score": 97.372,
+      "dims": {
+        "research": 97.416,
+        "teaching": 97.55,
+        "faculty": 97.259,
+        "openness": 97.236,
+        "resources": 97.322
+      }
+    },
+    {
+      "id": "u1vzfey1",
+      "name": "武汉大学",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 12,
+      "rank": 10,
+      "score": 97.105,
+      "dims": {
+        "research": 96.998,
+        "teaching": 97.25,
+        "faculty": 97.14,
+        "openness": 97.142,
+        "resources": 96.999
+      }
+    },
+    {
+      "id": "uqwbfa6",
+      "name": "北京航空航天大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 11,
+      "rank": 11,
+      "score": 96.774,
+      "dims": {
+        "research": 96.946,
+        "teaching": 96.623,
+        "faculty": 96.626,
+        "openness": 96.829,
+        "resources": 96.815
+      }
+    },
+    {
+      "id": "u1s3kg94",
+      "name": "华中科技大学",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 11,
+      "rank": 12,
+      "score": 96.433,
+      "dims": {
+        "research": 96.456,
+        "teaching": 96.414,
+        "faculty": 96.496,
+        "openness": 96.365,
+        "resources": 96.404
+      }
+    },
+    {
+      "id": "u4j5ii9",
+      "name": "哈尔滨工业大学",
+      "province": "黑龙江",
+      "region": "mainland",
+      "refAnchor": 13,
+      "rank": 13,
+      "score": 96.101,
+      "dims": {
+        "research": 96.14,
+        "teaching": 96.056,
+        "faculty": 96.035,
+        "openness": 96.063,
+        "resources": 96.232
+      }
+    },
+    {
+      "id": "u158b6rx",
+      "name": "东南大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 15,
+      "rank": 14,
+      "score": 95.798,
+      "dims": {
+        "research": 95.762,
+        "teaching": 95.805,
+        "faculty": 95.942,
+        "openness": 95.677,
+        "resources": 95.791
+      }
+    },
+    {
+      "id": "u1ytmrqi",
+      "name": "同济大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 16,
+      "rank": 15,
+      "score": 95.411,
+      "dims": {
+        "research": 95.364,
+        "teaching": 95.436,
+        "faculty": 95.482,
+        "openness": 95.397,
+        "resources": 95.382
+      }
+    },
+    {
+      "id": "u1vryf8u",
+      "name": "天津大学",
+      "province": "天津",
+      "region": "mainland",
+      "refAnchor": 18,
+      "rank": 16,
+      "score": 95.144,
+      "dims": {
+        "research": 95.167,
+        "teaching": 95.174,
+        "faculty": 95.124,
+        "openness": 95.278,
+        "resources": 94.927
+      }
+    },
+    {
+      "id": "u1s1mepv",
+      "name": "中国人民大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 18,
+      "rank": 17,
+      "score": 94.797,
+      "dims": {
+        "research": 94.726,
+        "teaching": 94.849,
+        "faculty": 94.669,
+        "openness": 94.931,
+        "resources": 94.888
+      }
+    },
+    {
+      "id": "uzubin2",
+      "name": "北京师范大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 19,
+      "rank": 18,
+      "score": 94.442,
+      "dims": {
+        "research": 94.343,
+        "teaching": 94.382,
+        "faculty": 94.409,
+        "openness": 94.597,
+        "resources": 94.605
+      }
+    },
+    {
+      "id": "ujp57y3",
+      "name": "南开大学",
+      "province": "天津",
+      "region": "mainland",
+      "refAnchor": 20,
+      "rank": 19,
+      "score": 94.125,
+      "dims": {
+        "research": 94.063,
+        "teaching": 94.255,
+        "faculty": 94.176,
+        "openness": 93.999,
+        "resources": 94.115
+      }
+    },
+    {
+      "id": "u13bmry1",
+      "name": "山东大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 21,
+      "rank": 20,
+      "score": 93.862,
+      "dims": {
+        "research": 93.885,
+        "teaching": 93.905,
+        "faculty": 93.711,
+        "openness": 94.014,
+        "resources": 93.79
+      }
+    },
+    {
+      "id": "uq17i2o",
+      "name": "四川大学",
+      "province": "四川",
+      "region": "mainland",
+      "refAnchor": 15,
+      "rank": 21,
+      "score": 93.539,
+      "dims": {
+        "research": 93.496,
+        "teaching": 93.606,
+        "faculty": 93.444,
+        "openness": 93.562,
+        "resources": 93.629
+      }
+    },
+    {
+      "id": "uz7rj8k",
+      "name": "吉林大学",
+      "province": "吉林",
+      "region": "mainland",
+      "refAnchor": 22,
+      "rank": 22,
+      "score": 93.143,
+      "dims": {
+        "research": 93.235,
+        "teaching": 93.014,
+        "faculty": 93.142,
+        "openness": 93.126,
+        "resources": 93.181
+      }
+    },
+    {
+      "id": "um1tv2w",
+      "name": "中南大学",
+      "province": "湖南",
+      "region": "mainland",
+      "refAnchor": 23,
+      "rank": 23,
+      "score": 92.816,
+      "dims": {
+        "research": 92.884,
+        "teaching": 92.795,
+        "faculty": 92.639,
+        "openness": 93.009,
+        "resources": 92.746
+      }
+    },
+    {
+      "id": "unfa6",
+      "name": "厦门大学",
+      "province": "福建",
+      "region": "mainland",
+      "refAnchor": 24,
+      "rank": 24,
+      "score": 92.518,
+      "dims": {
+        "research": 92.403,
+        "teaching": 92.46,
+        "faculty": 92.617,
+        "openness": 92.48,
+        "resources": 92.74
+      }
+    },
+    {
+      "id": "u1f6o8aa",
+      "name": "北京理工大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 14,
+      "rank": 25,
+      "score": 92.17,
+      "dims": {
+        "research": 92.297,
+        "teaching": 92.035,
+        "faculty": 92.198,
+        "openness": 92.114,
+        "resources": 92.152
+      }
+    },
+    {
+      "id": "u12pzut2",
+      "name": "华南理工大学",
+      "province": "广东",
+      "region": "mainland",
+      "refAnchor": 26,
+      "rank": 26,
+      "score": 91.851,
+      "dims": {
+        "research": 91.73,
+        "teaching": 91.871,
+        "faculty": 92.004,
+        "openness": 91.919,
+        "resources": 91.765
+      }
+    },
+    {
+      "id": "u1spjwm0",
+      "name": "大连理工大学",
+      "province": "辽宁",
+      "region": "mainland",
+      "refAnchor": 26,
+      "rank": 27,
+      "score": 91.554,
+      "dims": {
+        "research": 91.484,
+        "teaching": 91.67,
+        "faculty": 91.501,
+        "openness": 91.464,
+        "resources": 91.691
+      }
+    },
+    {
+      "id": "u1mor4gk",
+      "name": "电子科技大学",
+      "province": "四川",
+      "region": "mainland",
+      "refAnchor": 28,
+      "rank": 28,
+      "score": 91.199,
+      "dims": {
+        "research": 91.209,
+        "teaching": 91.181,
+        "faculty": 91.214,
+        "openness": 91.246,
+        "resources": 91.133
+      }
+    },
+    {
+      "id": "uhqoks3",
+      "name": "湖南大学",
+      "province": "湖南",
+      "region": "mainland",
+      "refAnchor": 29,
+      "rank": 29,
+      "score": 90.87,
+      "dims": {
+        "research": 90.881,
+        "teaching": 90.951,
+        "faculty": 90.816,
+        "openness": 90.769,
+        "resources": 90.913
+      }
+    },
+    {
+      "id": "ujf38xv",
+      "name": "华东师范大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 30,
+      "rank": 30,
+      "score": 90.541,
+      "dims": {
+        "research": 90.387,
+        "teaching": 90.467,
+        "faculty": 90.683,
+        "openness": 90.653,
+        "resources": 90.634
+      }
+    },
+    {
+      "id": "u1i4ev9v",
+      "name": "重庆大学",
+      "province": "重庆",
+      "region": "mainland",
+      "refAnchor": 25,
+      "rank": 31,
+      "score": 90.224,
+      "dims": {
+        "research": 90.103,
+        "teaching": 90.278,
+        "faculty": 90.22,
+        "openness": 90.353,
+        "resources": 90.239
+      }
+    },
+    {
+      "id": "ux8ba2c",
+      "name": "中国农业大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 30,
+      "rank": 32,
+      "score": 89.943,
+      "dims": {
+        "research": 89.958,
+        "teaching": 90.051,
+        "faculty": 89.96,
+        "openness": 89.756,
+        "resources": 89.931
+      }
+    },
+    {
+      "id": "ucp7kl5",
+      "name": "西北工业大学",
+      "province": "陕西",
+      "region": "mainland",
+      "refAnchor": 25,
+      "rank": 33,
+      "score": 89.597,
+      "dims": {
+        "research": 89.588,
+        "teaching": 89.601,
+        "faculty": 89.719,
+        "openness": 89.45,
+        "resources": 89.602
+      }
+    },
+    {
+      "id": "u1tkb7hx",
+      "name": "南方科技大学",
+      "province": "广东",
+      "region": "mainland",
+      "refAnchor": 33,
+      "rank": 34,
+      "score": 89.301,
+      "dims": {
+        "research": 89.38,
+        "teaching": 89.341,
+        "faculty": 89.225,
+        "openness": 89.267,
+        "resources": 89.226
+      }
+    },
+    {
+      "id": "uywp39p",
+      "name": "东北大学",
+      "province": "辽宁",
+      "region": "mainland",
+      "refAnchor": 33,
+      "rank": 35,
+      "score": 88.966,
+      "dims": {
+        "research": 88.792,
+        "teaching": 89.005,
+        "faculty": 89.043,
+        "openness": 89.065,
+        "resources": 89.029
+      }
+    },
+    {
+      "id": "u1oj8i5e",
+      "name": "北京科技大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 35,
+      "rank": 36,
+      "score": 88.595,
+      "dims": {
+        "research": 88.553,
+        "teaching": 88.59,
+        "faculty": 88.778,
+        "openness": 88.465,
+        "resources": 88.574
+      }
+    },
+    {
+      "id": "uk4cj3m",
+      "name": "南京理工大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 36,
+      "rank": 37,
+      "score": 88.272,
+      "dims": {
+        "research": 88.086,
+        "teaching": 88.412,
+        "faculty": 88.229,
+        "openness": 88.386,
+        "resources": 88.355
+      }
+    },
+    {
+      "id": "u4734ke",
+      "name": "南京航空航天大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 37,
+      "rank": 38,
+      "score": 87.981,
+      "dims": {
+        "research": 87.848,
+        "teaching": 87.883,
+        "faculty": 88.144,
+        "openness": 88.076,
+        "resources": 88.06
+      }
+    },
+    {
+      "id": "udnuqc",
+      "name": "西安电子科技大学",
+      "province": "陕西",
+      "region": "mainland",
+      "refAnchor": 38,
+      "rank": 39,
+      "score": 87.672,
+      "dims": {
+        "research": 87.55,
+        "teaching": 87.728,
+        "faculty": 87.799,
+        "openness": 87.519,
+        "resources": 87.822
+      }
+    },
+    {
+      "id": "u1hsl9ni",
+      "name": "兰州大学",
+      "province": "甘肃",
+      "region": "mainland",
+      "refAnchor": 40,
+      "rank": 40,
+      "score": 87.335,
+      "dims": {
+        "research": 87.285,
+        "teaching": 87.44,
+        "faculty": 87.351,
+        "openness": 87.237,
+        "resources": 87.359
+      }
+    },
+    {
+      "id": "uf7hi3d",
+      "name": "苏州大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 40,
+      "rank": 41,
+      "score": 87.018,
+      "dims": {
+        "research": 87.17,
+        "teaching": 86.929,
+        "faculty": 87.042,
+        "openness": 86.979,
+        "resources": 86.863
+      }
+    },
+    {
+      "id": "u1y3iohh",
+      "name": "北京交通大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 41,
+      "rank": 42,
+      "score": 86.678,
+      "dims": {
+        "research": 86.71,
+        "teaching": 86.702,
+        "faculty": 86.717,
+        "openness": 86.626,
+        "resources": 86.582
+      }
+    },
+    {
+      "id": "u2cw2mj",
+      "name": "华东理工大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 43,
+      "rank": 43,
+      "score": 86.327,
+      "dims": {
+        "research": 86.487,
+        "teaching": 86.259,
+        "faculty": 86.191,
+        "openness": 86.335,
+        "resources": 86.297
+      }
+    },
+    {
+      "id": "ui7vzau",
+      "name": "哈尔滨工程大学",
+      "province": "黑龙江",
+      "region": "mainland",
+      "refAnchor": 42,
+      "rank": 44,
+      "score": 85.996,
+      "dims": {
+        "research": 85.979,
+        "teaching": 85.998,
+        "faculty": 86.162,
+        "openness": 85.869,
+        "resources": 85.933
+      }
+    },
+    {
+      "id": "u1ntuifj",
+      "name": "华中农业大学",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 42,
+      "rank": 45,
+      "score": 85.675,
+      "dims": {
+        "research": 85.866,
+        "teaching": 85.666,
+        "faculty": 85.51,
+        "openness": 85.52,
+        "resources": 85.719
+      }
+    },
+    {
+      "id": "u3e8asg",
+      "name": "东北师范大学",
+      "province": "吉林",
+      "region": "mainland",
+      "refAnchor": 44,
+      "rank": 46,
+      "score": 85.408,
+      "dims": {
+        "research": 85.22,
+        "teaching": 85.491,
+        "faculty": 85.37,
+        "openness": 85.523,
+        "resources": 85.574
+      }
+    },
+    {
+      "id": "u1136e36",
+      "name": "上海科技大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 45,
+      "rank": 47,
+      "score": 85.054,
+      "dims": {
+        "research": 84.921,
+        "teaching": 85.01,
+        "faculty": 85.079,
+        "openness": 85.14,
+        "resources": 85.255
+      }
+    },
+    {
+      "id": "u1esnqnk",
+      "name": "华中师范大学",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 47,
+      "rank": 48,
+      "score": 84.722,
+      "dims": {
+        "research": 84.638,
+        "teaching": 84.692,
+        "faculty": 84.899,
+        "openness": 84.627,
+        "resources": 84.793
+      }
+    },
+    {
+      "id": "u1486kiv",
+      "name": "上海大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 48,
+      "rank": 49,
+      "score": 84.431,
+      "dims": {
+        "research": 84.283,
+        "teaching": 84.501,
+        "faculty": 84.52,
+        "openness": 84.542,
+        "resources": 84.364
+      }
+    },
+    {
+      "id": "uj1lehb",
+      "name": "郑州大学",
+      "province": "河南",
+      "region": "mainland",
+      "refAnchor": 46,
+      "rank": 50,
+      "score": 84.064,
+      "dims": {
+        "research": 84.191,
+        "teaching": 83.991,
+        "faculty": 83.843,
+        "openness": 84.194,
+        "resources": 84.092
+      }
+    },
+    {
+      "id": "u1uibmu6",
+      "name": "南京师范大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 48,
+      "rank": 51,
+      "score": 83.771,
+      "dims": {
+        "research": 83.698,
+        "teaching": 83.846,
+        "faculty": 83.662,
+        "openness": 83.853,
+        "resources": 83.86
+      }
+    },
+    {
+      "id": "ufxku90",
+      "name": "中国海洋大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 49,
+      "rank": 52,
+      "score": 83.445,
+      "dims": {
+        "research": 83.492,
+        "teaching": 83.559,
+        "faculty": 83.262,
+        "openness": 83.596,
+        "resources": 83.26
+      }
+    },
+    {
+      "id": "u1qj5x5y",
+      "name": "天津医科大学",
+      "province": "天津",
+      "region": "mainland",
+      "refAnchor": 50,
+      "rank": 53,
+      "score": 83.075,
+      "dims": {
+        "research": 83.21,
+        "teaching": 82.995,
+        "faculty": 83.154,
+        "openness": 82.855,
+        "resources": 83.068
+      }
+    },
+    {
+      "id": "u136vvcp",
+      "name": "暨南大学",
+      "province": "广东",
+      "region": "mainland",
+      "refAnchor": 50,
+      "rank": 54,
+      "score": 82.741,
+      "dims": {
+        "research": 82.895,
+        "teaching": 82.683,
+        "faculty": 82.753,
+        "openness": 82.613,
+        "resources": 82.653
+      }
+    },
+    {
+      "id": "u1lv9fsq",
+      "name": "北京邮电大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 51,
+      "rank": 55,
+      "score": 82.463,
+      "dims": {
+        "research": 82.308,
+        "teaching": 82.561,
+        "faculty": 82.538,
+        "openness": 82.526,
+        "resources": 82.44
+      }
+    },
+    {
+      "id": "ug30384",
+      "name": "中国石油大学（北京）",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 50,
+      "rank": 56,
+      "score": 82.133,
+      "dims": {
+        "research": 82.185,
+        "teaching": 82.036,
+        "faculty": 82.042,
+        "openness": 82.374,
+        "resources": 82.036
+      }
+    },
+    {
+      "id": "u1q5e4gd",
+      "name": "南京农业大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 51,
+      "rank": 57,
+      "score": 81.798,
+      "dims": {
+        "research": 81.988,
+        "teaching": 81.688,
+        "faculty": 81.705,
+        "openness": 81.802,
+        "resources": 81.717
+      }
+    },
+    {
+      "id": "u1flkpp6",
+      "name": "河海大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 53,
+      "rank": 58,
+      "score": 81.508,
+      "dims": {
+        "research": 81.578,
+        "teaching": 81.543,
+        "faculty": 81.45,
+        "openness": 81.376,
+        "resources": 81.545
+      }
+    },
+    {
+      "id": "uh2q1kw",
+      "name": "武汉理工大学",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 54,
+      "rank": 59,
+      "score": 81.174,
+      "dims": {
+        "research": 81.213,
+        "teaching": 81.164,
+        "faculty": 81.201,
+        "openness": 81.096,
+        "resources": 81.163
+      }
+    },
+    {
+      "id": "uly5lfb",
+      "name": "香港中文大学（深圳）",
+      "province": "广东",
+      "kind": "sino-foreign",
+      "region": "mainland",
+      "refAnchor": 52,
+      "rank": 60,
+      "score": 80.801,
+      "dims": {
+        "research": 80.94,
+        "teaching": 80.913,
+        "faculty": 80.741,
+        "openness": 80.65,
+        "resources": 80.604
+      }
+    },
+    {
+      "id": "uodex9y",
+      "name": "江南大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 52,
+      "rank": 61,
+      "score": 80.501,
+      "dims": {
+        "research": 80.582,
+        "teaching": 80.416,
+        "faculty": 80.558,
+        "openness": 80.411,
+        "resources": 80.494
+      }
+    },
+    {
+      "id": "uzle1j",
+      "name": "中国矿业大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 56,
+      "rank": 62,
+      "score": 80.165,
+      "dims": {
+        "research": 80.246,
+        "teaching": 80.149,
+        "faculty": 80.259,
+        "openness": 80.001,
+        "resources": 80.081
+      }
+    },
+    {
+      "id": "u753us6",
+      "name": "西南大学",
+      "province": "重庆",
+      "region": "mainland",
+      "refAnchor": 57,
+      "rank": 63,
+      "score": 79.831,
+      "dims": {
+        "research": 79.871,
+        "teaching": 79.682,
+        "faculty": 79.828,
+        "openness": 79.957,
+        "resources": 79.846
+      }
+    },
+    {
+      "id": "u19byaar",
+      "name": "中南财经政法大学",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 56,
+      "rank": 64,
+      "score": 79.554,
+      "dims": {
+        "research": 79.66,
+        "teaching": 79.607,
+        "faculty": 79.5,
+        "openness": 79.394,
+        "resources": 79.519
+      }
+    },
+    {
+      "id": "u2o38og",
+      "name": "西南交通大学",
+      "province": "四川",
+      "region": "mainland",
+      "refAnchor": 55,
+      "rank": 65,
+      "score": 79.217,
+      "dims": {
+        "research": 79.108,
+        "teaching": 79.087,
+        "faculty": 79.28,
+        "openness": 79.39,
+        "resources": 79.352
+      }
+    },
+    {
+      "id": "u16p6aa2",
+      "name": "西北农林科技大学",
+      "province": "陕西",
+      "region": "mainland",
+      "refAnchor": 58,
+      "rank": 66,
+      "score": 78.86,
+      "dims": {
+        "research": 78.936,
+        "teaching": 78.868,
+        "faculty": 78.685,
+        "openness": 78.881,
+        "resources": 78.922
+      }
+    },
+    {
+      "id": "u69gcr1",
+      "name": "陕西师范大学",
+      "province": "陕西",
+      "region": "mainland",
+      "refAnchor": 60,
+      "rank": 67,
+      "score": 78.565,
+      "dims": {
+        "research": 78.685,
+        "teaching": 78.476,
+        "faculty": 78.474,
+        "openness": 78.498,
+        "resources": 78.671
+      }
+    },
+    {
+      "id": "ulhhdlk",
+      "name": "深圳大学",
+      "province": "广东",
+      "region": "mainland",
+      "refAnchor": 62,
+      "rank": 68,
+      "score": 78.233,
+      "dims": {
+        "research": 78.433,
+        "teaching": 78.326,
+        "faculty": 78.066,
+        "openness": 78.024,
+        "resources": 78.164
+      }
+    },
+    {
+      "id": "u1fsz5h2",
+      "name": "中国地质大学（武汉）",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 59,
+      "rank": 69,
+      "score": 77.915,
+      "dims": {
+        "research": 78.099,
+        "teaching": 77.828,
+        "faculty": 77.823,
+        "openness": 77.796,
+        "resources": 77.952
+      }
+    },
+    {
+      "id": "uoqjo46",
+      "name": "西北大学",
+      "province": "陕西",
+      "region": "mainland",
+      "refAnchor": 65,
+      "rank": 70,
+      "score": 77.535,
+      "dims": {
+        "research": 77.584,
+        "teaching": 77.625,
+        "faculty": 77.462,
+        "openness": 77.585,
+        "resources": 77.341
+      }
+    },
+    {
+      "id": "u1xxr8hu",
+      "name": "北京化工大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 64,
+      "rank": 71,
+      "score": 77.235,
+      "dims": {
+        "research": 77.178,
+        "teaching": 77.259,
+        "faculty": 77.23,
+        "openness": 77.272,
+        "resources": 77.278
+      }
+    },
+    {
+      "id": "uizbscs",
+      "name": "云南大学",
+      "province": "云南",
+      "region": "mainland",
+      "refAnchor": 65,
+      "rank": 72,
+      "score": 76.91,
+      "dims": {
+        "research": 76.982,
+        "teaching": 76.933,
+        "faculty": 76.879,
+        "openness": 77.013,
+        "resources": 76.655
+      }
+    },
+    {
+      "id": "u9609yf",
+      "name": "中国石油大学（华东）",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 66,
+      "rank": 73,
+      "score": 76.605,
+      "dims": {
+        "research": 76.427,
+        "teaching": 76.655,
+        "faculty": 76.617,
+        "openness": 76.851,
+        "resources": 76.584
+      }
+    },
+    {
+      "id": "u1o3f18s",
+      "name": "北京工业大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 63,
+      "rank": 74,
+      "score": 76.294,
+      "dims": {
+        "research": 76.437,
+        "teaching": 76.188,
+        "faculty": 76.291,
+        "openness": 76.214,
+        "resources": 76.271
+      }
+    },
+    {
+      "id": "u1q2lc0p",
+      "name": "福州大学",
+      "province": "福建",
+      "region": "mainland",
+      "refAnchor": 69,
+      "rank": 75,
+      "score": 75.951,
+      "dims": {
+        "research": 75.997,
+        "teaching": 75.824,
+        "faculty": 75.837,
+        "openness": 76.144,
+        "resources": 76.001
+      }
+    },
+    {
+      "id": "u1pvy7p6",
+      "name": "东华大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 67,
+      "rank": 76,
+      "score": 75.602,
+      "dims": {
+        "research": 75.767,
+        "teaching": 75.58,
+        "faculty": 75.462,
+        "openness": 75.462,
+        "resources": 75.666
+      }
+    },
+    {
+      "id": "u123frm3",
+      "name": "浙江工业大学",
+      "province": "浙江",
+      "region": "mainland",
+      "refAnchor": 70,
+      "rank": 77,
+      "score": 75.27,
+      "dims": {
+        "research": 75.339,
+        "teaching": 75.095,
+        "faculty": 75.12,
+        "openness": 75.471,
+        "resources": 75.392
+      }
+    },
+    {
+      "id": "u19n96wz",
+      "name": "宁波大学",
+      "province": "浙江",
+      "region": "mainland",
+      "refAnchor": 68,
+      "rank": 78,
+      "score": 74.947,
+      "dims": {
+        "research": 74.89,
+        "teaching": 74.886,
+        "faculty": 75.093,
+        "openness": 74.853,
+        "resources": 75.056
+      }
+    },
+    {
+      "id": "ukex31e",
+      "name": "华南师范大学",
+      "province": "广东",
+      "region": "mainland",
+      "refAnchor": 71,
+      "rank": 79,
+      "score": 74.675,
+      "dims": {
+        "research": 74.685,
+        "teaching": 74.564,
+        "faculty": 74.58,
+        "openness": 74.837,
+        "resources": 74.781
+      }
+    },
+    {
+      "id": "u12bh538",
+      "name": "合肥工业大学",
+      "province": "安徽",
+      "region": "mainland",
+      "refAnchor": 73,
+      "rank": 80,
+      "score": 74.334,
+      "dims": {
+        "research": 74.21,
+        "teaching": 74.28,
+        "faculty": 74.487,
+        "openness": 74.454,
+        "resources": 74.31
+      }
+    },
+    {
+      "id": "uxbe987",
+      "name": "南昌大学",
+      "province": "江西",
+      "region": "mainland",
+      "refAnchor": 69,
+      "rank": 81,
+      "score": 74.021,
+      "dims": {
+        "research": 74.061,
+        "teaching": 73.952,
+        "faculty": 74.001,
+        "openness": 73.97,
+        "resources": 74.137
+      }
+    },
+    {
+      "id": "u1fevr0o",
+      "name": "上海纽约大学",
+      "province": "上海",
+      "kind": "sino-foreign",
+      "region": "mainland",
+      "refAnchor": 84,
+      "rank": 82,
+      "score": 73.7,
+      "dims": {
+        "research": 73.749,
+        "teaching": 73.529,
+        "faculty": 73.755,
+        "openness": 73.84,
+        "resources": 73.634
+      }
+    },
+    {
+      "id": "u1djtklo",
+      "name": "中国地质大学（北京）",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 71,
+      "rank": 83,
+      "score": 73.364,
+      "dims": {
+        "research": 73.27,
+        "teaching": 73.39,
+        "faculty": 73.486,
+        "openness": 73.249,
+        "resources": 73.469
+      }
+    },
+    {
+      "id": "u6t1x3n",
+      "name": "华北电力大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 74,
+      "rank": 84,
+      "score": 73.041,
+      "dims": {
+        "research": 73.201,
+        "teaching": 73.104,
+        "faculty": 72.938,
+        "openness": 72.817,
+        "resources": 73.026
+      }
+    },
+    {
+      "id": "u1pm0j22",
+      "name": "南京邮电大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 75,
+      "rank": 85,
+      "score": 72.686,
+      "dims": {
+        "research": 72.795,
+        "teaching": 72.627,
+        "faculty": 72.706,
+        "openness": 72.563,
+        "resources": 72.674
+      }
+    },
+    {
+      "id": "ucn02pp",
+      "name": "中国矿业大学（北京）",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 76,
+      "rank": 86,
+      "score": 72.346,
+      "dims": {
+        "research": 72.134,
+        "teaching": 72.505,
+        "faculty": 72.477,
+        "openness": 72.3,
+        "resources": 72.385
+      }
+    },
+    {
+      "id": "u1p12tny",
+      "name": "江苏大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 78,
+      "rank": 87,
+      "score": 72.067,
+      "dims": {
+        "research": 72,
+        "teaching": 72.264,
+        "faculty": 72.027,
+        "openness": 71.926,
+        "resources": 72.109
+      }
+    },
+    {
+      "id": "uy7xx6",
+      "name": "扬州大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 81,
+      "rank": 88,
+      "score": 71.698,
+      "dims": {
+        "research": 71.625,
+        "teaching": 71.704,
+        "faculty": 71.715,
+        "openness": 71.655,
+        "resources": 71.859
+      }
+    },
+    {
+      "id": "urizduo",
+      "name": "长安大学",
+      "province": "陕西",
+      "region": "mainland",
+      "refAnchor": 79,
+      "rank": 89,
+      "score": 71.438,
+      "dims": {
+        "research": 71.466,
+        "teaching": 71.472,
+        "faculty": 71.466,
+        "openness": 71.263,
+        "resources": 71.488
+      }
+    },
+    {
+      "id": "u1aq9mfi",
+      "name": "北京林业大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 82,
+      "rank": 90,
+      "score": 71.075,
+      "dims": {
+        "research": 70.822,
+        "teaching": 71.14,
+        "faculty": 71.13,
+        "openness": 71.273,
+        "resources": 71.172
+      }
+    },
+    {
+      "id": "uclhj2k",
+      "name": "南京工业大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 85,
+      "rank": 91,
+      "score": 70.789,
+      "dims": {
+        "research": 70.908,
+        "teaching": 70.514,
+        "faculty": 70.801,
+        "openness": 70.922,
+        "resources": 70.814
+      }
+    },
+    {
+      "id": "u11envda",
+      "name": "燕山大学",
+      "province": "河北",
+      "region": "mainland",
+      "refAnchor": 88,
+      "rank": 92,
+      "score": 70.402,
+      "dims": {
+        "research": 70.581,
+        "teaching": 70.267,
+        "faculty": 70.454,
+        "openness": 70.193,
+        "resources": 70.418
+      }
+    },
+    {
+      "id": "u12x1mka",
+      "name": "湖南师范大学",
+      "province": "湖南",
+      "region": "mainland",
+      "refAnchor": 87,
+      "rank": 93,
+      "score": 70.092,
+      "dims": {
+        "research": 70.085,
+        "teaching": 70.04,
+        "faculty": 70.162,
+        "openness": 70.123,
+        "resources": 70.053
+      }
+    },
+    {
+      "id": "u1un1456",
+      "name": "河南大学",
+      "province": "河南",
+      "region": "mainland",
+      "refAnchor": 85,
+      "rank": 94,
+      "score": 69.763,
+      "dims": {
+        "research": 69.806,
+        "teaching": 69.622,
+        "faculty": 69.723,
+        "openness": 69.925,
+        "resources": 69.77
+      }
+    },
+    {
+      "id": "u1mzieaw",
+      "name": "首都师范大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 89,
+      "rank": 95,
+      "score": 69.458,
+      "dims": {
+        "research": 69.414,
+        "teaching": 69.524,
+        "faculty": 69.537,
+        "openness": 69.29,
+        "resources": 69.52
+      }
+    },
+    {
+      "id": "u6uuks7",
+      "name": "杭州电子科技大学",
+      "province": "浙江",
+      "region": "mainland",
+      "refAnchor": 91,
+      "rank": 96,
+      "score": 69.086,
+      "dims": {
+        "research": 69.115,
+        "teaching": 68.922,
+        "faculty": 68.952,
+        "openness": 69.282,
+        "resources": 69.252
+      }
+    },
+    {
+      "id": "usd0dr",
+      "name": "南京信息工程大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 90,
+      "rank": 97,
+      "score": 68.795,
+      "dims": {
+        "research": 68.728,
+        "teaching": 68.71,
+        "faculty": 68.755,
+        "openness": 68.884,
+        "resources": 69.017
+      }
+    },
+    {
+      "id": "u1jkaaqv",
+      "name": "宁波诺丁汉大学",
+      "province": "浙江",
+      "kind": "sino-foreign",
+      "region": "mainland",
+      "refAnchor": 88,
+      "rank": 98,
+      "score": 68.463,
+      "dims": {
+        "research": 68.364,
+        "teaching": 68.381,
+        "faculty": 68.503,
+        "openness": 68.755,
+        "resources": 68.398
+      }
+    },
+    {
+      "id": "um0f162",
+      "name": "太原理工大学",
+      "province": "山西",
+      "region": "mainland",
+      "refAnchor": 89,
+      "rank": 99,
+      "score": 68.161,
+      "dims": {
+        "research": 68.058,
+        "teaching": 68.134,
+        "faculty": 68.334,
+        "openness": 68.081,
+        "resources": 68.252
+      }
+    },
+    {
+      "id": "uxgs1gr",
+      "name": "大连海事大学",
+      "province": "辽宁",
+      "region": "mainland",
+      "refAnchor": 92,
+      "rank": 100,
+      "score": 67.809,
+      "dims": {
+        "research": 67.776,
+        "teaching": 67.585,
+        "faculty": 67.945,
+        "openness": 67.976,
+        "resources": 67.842
+      }
+    },
+    {
+      "id": "up4rh9h",
+      "name": "首都医科大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 92,
+      "rank": 101,
+      "score": 67.495,
+      "dims": {
+        "research": 67.648,
+        "teaching": 67.407,
+        "faculty": 67.381,
+        "openness": 67.51,
+        "resources": 67.473
+      }
+    },
+    {
+      "id": "u1cil2h3",
+      "name": "湘潭大学",
+      "province": "湖南",
+      "region": "mainland",
+      "refAnchor": 92,
+      "rank": 102,
+      "score": 67.212,
+      "dims": {
+        "research": 67.144,
+        "teaching": 67.219,
+        "faculty": 67.361,
+        "openness": 67.057,
+        "resources": 67.304
+      }
+    },
+    {
+      "id": "u6gavg5",
+      "name": "河北工业大学",
+      "province": "天津",
+      "region": "mainland",
+      "refAnchor": 94,
+      "rank": 103,
+      "score": 66.851,
+      "dims": {
+        "research": 66.723,
+        "teaching": 66.787,
+        "faculty": 67.078,
+        "openness": 66.751,
+        "resources": 66.999
+      }
+    },
+    {
+      "id": "uuoza9x",
+      "name": "西南财经大学",
+      "province": "四川",
+      "region": "mainland",
+      "refAnchor": 93,
+      "rank": 104,
+      "score": 66.548,
+      "dims": {
+        "research": 66.605,
+        "teaching": 66.397,
+        "faculty": 66.676,
+        "openness": 66.542,
+        "resources": 66.494
+      }
+    },
+    {
+      "id": "uootfoe",
+      "name": "广西大学",
+      "province": "广西",
+      "region": "mainland",
+      "refAnchor": 96,
+      "rank": 105,
+      "score": 66.224,
+      "dims": {
+        "research": 66.333,
+        "teaching": 66.16,
+        "faculty": 66.139,
+        "openness": 66.259,
+        "resources": 66.186
+      }
+    },
+    {
+      "id": "uqbr6yx",
+      "name": "华南农业大学",
+      "province": "广东",
+      "region": "mainland",
+      "refAnchor": 93,
+      "rank": 106,
+      "score": 65.865,
+      "dims": {
+        "research": 65.807,
+        "teaching": 65.803,
+        "faculty": 66.003,
+        "openness": 65.905,
+        "resources": 65.835
+      }
+    },
+    {
+      "id": "u1xauqrc",
+      "name": "福建师范大学",
+      "province": "福建",
+      "region": "mainland",
+      "refAnchor": 95,
+      "rank": 107,
+      "score": 65.512,
+      "dims": {
+        "research": 65.502,
+        "teaching": 65.483,
+        "faculty": 65.568,
+        "openness": 65.366,
+        "resources": 65.664
+      }
+    },
+    {
+      "id": "u1malrc9",
+      "name": "广州大学",
+      "province": "广东",
+      "region": "mainland",
+      "refAnchor": 97,
+      "rank": 108,
+      "score": 65.225,
+      "dims": {
+        "research": 65.187,
+        "teaching": 65.182,
+        "faculty": 65.242,
+        "openness": 65.417,
+        "resources": 65.124
+      }
+    },
+    {
+      "id": "u1ky5oge",
+      "name": "南京林业大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 97,
+      "rank": 109,
+      "score": 64.928,
+      "dims": {
+        "research": 65.042,
+        "teaching": 64.846,
+        "faculty": 65.084,
+        "openness": 64.682,
+        "resources": 64.888
+      }
+    },
+    {
+      "id": "ujaj11d",
+      "name": "浙江师范大学",
+      "province": "浙江",
+      "region": "mainland",
+      "refAnchor": 99,
+      "rank": 110,
+      "score": 64.583,
+      "dims": {
+        "research": 64.548,
+        "teaching": 64.795,
+        "faculty": 64.53,
+        "openness": 64.443,
+        "resources": 64.556
+      }
+    },
+    {
+      "id": "udbveae",
+      "name": "安徽大学",
+      "province": "安徽",
+      "region": "mainland",
+      "refAnchor": 100,
+      "rank": 111,
+      "score": 64.289,
+      "dims": {
+        "research": 64.192,
+        "teaching": 64.102,
+        "faculty": 64.396,
+        "openness": 64.561,
+        "resources": 64.312
+      }
+    },
+    {
+      "id": "u1g328bg",
+      "name": "山东师范大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 104,
+      "rank": 112,
+      "score": 63.962,
+      "dims": {
+        "research": 64.084,
+        "teaching": 63.945,
+        "faculty": 64.017,
+        "openness": 63.768,
+        "resources": 63.889
+      }
+    },
+    {
+      "id": "u13zpd4k",
+      "name": "山西大学",
+      "province": "山西",
+      "region": "mainland",
+      "refAnchor": 102,
+      "rank": 113,
+      "score": 63.609,
+      "dims": {
+        "research": 63.479,
+        "teaching": 63.497,
+        "faculty": 63.664,
+        "openness": 63.779,
+        "resources": 63.772
+      }
+    },
+    {
+      "id": "u6q2n0i",
+      "name": "杭州师范大学",
+      "province": "浙江",
+      "region": "mainland",
+      "refAnchor": 105,
+      "rank": 114,
+      "score": 63.302,
+      "dims": {
+        "research": 63.281,
+        "teaching": 63.352,
+        "faculty": 63.231,
+        "openness": 63.44,
+        "resources": 63.208
+      }
+    },
+    {
+      "id": "u17360p9",
+      "name": "昆明理工大学",
+      "province": "云南",
+      "region": "mainland",
+      "refAnchor": 109,
+      "rank": 115,
+      "score": 62.958,
+      "dims": {
+        "research": 63.055,
+        "teaching": 62.73,
+        "faculty": 63.114,
+        "openness": 63.04,
+        "resources": 62.806
+      }
+    },
+    {
+      "id": "unhtwjm",
+      "name": "上海理工大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 108,
+      "rank": 116,
+      "score": 62.654,
+      "dims": {
+        "research": 62.617,
+        "teaching": 62.802,
+        "faculty": 62.494,
+        "openness": 62.734,
+        "resources": 62.633
+      }
+    },
+    {
+      "id": "uar3cnz",
+      "name": "西交利物浦大学",
+      "province": "江苏",
+      "kind": "sino-foreign",
+      "region": "mainland",
+      "refAnchor": 112,
+      "rank": 117,
+      "score": 62.306,
+      "dims": {
+        "research": 62.182,
+        "teaching": 62.328,
+        "faculty": 62.482,
+        "openness": 62.132,
+        "resources": 62.467
+      }
+    },
+    {
+      "id": "u1nnialu",
+      "name": "东北财经大学",
+      "province": "辽宁",
+      "region": "mainland",
+      "refAnchor": 114,
+      "rank": 118,
+      "score": 61.939,
+      "dims": {
+        "research": 62.013,
+        "teaching": 62.13,
+        "faculty": 61.792,
+        "openness": 61.797,
+        "resources": 61.863
+      }
+    },
+    {
+      "id": "u1swdbc3",
+      "name": "贵州大学",
+      "province": "贵州",
+      "region": "mainland",
+      "refAnchor": 111,
+      "rank": 119,
+      "score": 61.634,
+      "dims": {
+        "research": 61.465,
+        "teaching": 61.815,
+        "faculty": 61.581,
+        "openness": 61.803,
+        "resources": 61.57
+      }
+    },
+    {
+      "id": "u1xc8qrn",
+      "name": "青岛大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 110,
+      "rank": 120,
+      "score": 61.302,
+      "dims": {
+        "research": 61.194,
+        "teaching": 61.275,
+        "faculty": 61.46,
+        "openness": 61.404,
+        "resources": 61.218
+      }
+    },
+    {
+      "id": "ujst7yj",
+      "name": "河南师范大学",
+      "province": "河南",
+      "region": "mainland",
+      "refAnchor": 119,
+      "rank": 121,
+      "score": 60.989,
+      "dims": {
+        "research": 60.934,
+        "teaching": 61.013,
+        "faculty": 60.807,
+        "openness": 61.173,
+        "resources": 61.111
+      }
+    },
+    {
+      "id": "u193fhq9",
+      "name": "大连医科大学",
+      "province": "辽宁",
+      "region": "mainland",
+      "refAnchor": 113,
+      "rank": 122,
+      "score": 60.667,
+      "dims": {
+        "research": 60.769,
+        "teaching": 60.624,
+        "faculty": 60.554,
+        "openness": 60.845,
+        "resources": 60.487
+      }
+    },
+    {
+      "id": "uc5vepw",
+      "name": "广东工业大学",
+      "province": "广东",
+      "region": "mainland",
+      "refAnchor": 116,
+      "rank": 123,
+      "score": 60.342,
+      "dims": {
+        "research": 60.26,
+        "teaching": 60.474,
+        "faculty": 60.476,
+        "openness": 60.268,
+        "resources": 60.192
+      }
+    },
+    {
+      "id": "uiww4u2",
+      "name": "河北大学",
+      "province": "河北",
+      "region": "mainland",
+      "refAnchor": 120,
+      "rank": 124,
+      "score": 60.019,
+      "dims": {
+        "research": 60.013,
+        "teaching": 59.925,
+        "faculty": 60.081,
+        "openness": 59.954,
+        "resources": 60.165
+      }
+    },
+    {
+      "id": "u12r8ed3",
+      "name": "温州大学",
+      "province": "浙江",
+      "region": "mainland",
+      "refAnchor": 121,
+      "rank": 125,
+      "score": 59.683,
+      "dims": {
+        "research": 59.546,
+        "teaching": 59.782,
+        "faculty": 59.648,
+        "openness": 59.781,
+        "resources": 59.739
+      }
+    },
+    {
+      "id": "u1mcsw0d",
+      "name": "南通大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 124,
+      "rank": 126,
+      "score": 59.409,
+      "dims": {
+        "research": 59.13,
+        "teaching": 59.453,
+        "faculty": 59.54,
+        "openness": 59.551,
+        "resources": 59.549
+      }
+    },
+    {
+      "id": "u15zjadw",
+      "name": "宁夏大学",
+      "province": "宁夏",
+      "region": "mainland",
+      "refAnchor": 127,
+      "rank": 127,
+      "score": 59.039,
+      "dims": {
+        "research": 59.103,
+        "teaching": 59.073,
+        "faculty": 58.913,
+        "openness": 59.044,
+        "resources": 59.031
+      }
+    },
+    {
+      "id": "u17huh6u",
+      "name": "新疆大学",
+      "province": "新疆",
+      "region": "mainland",
+      "refAnchor": 126,
+      "rank": 128,
+      "score": 58.739,
+      "dims": {
+        "research": 58.895,
+        "teaching": 58.743,
+        "faculty": 58.644,
+        "openness": 58.56,
+        "resources": 58.761
+      }
+    },
+    {
+      "id": "u915pzc",
+      "name": "内蒙古大学",
+      "province": "内蒙古",
+      "region": "mainland",
+      "refAnchor": 128,
+      "rank": 129,
+      "score": 58.39,
+      "dims": {
+        "research": 58.326,
+        "teaching": 58.386,
+        "faculty": 58.293,
+        "openness": 58.628,
+        "resources": 58.39
+      }
+    },
+    {
+      "id": "u1t7zoku",
+      "name": "上海师范大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 125,
+      "rank": 130,
+      "score": 58.055,
+      "dims": {
+        "research": 58.022,
+        "teaching": 58.268,
+        "faculty": 57.896,
+        "openness": 58.063,
+        "resources": 58.004
+      }
+    },
+    {
+      "id": "u1opijce",
+      "name": "海南大学",
+      "province": "海南",
+      "region": "mainland",
+      "refAnchor": 129,
+      "rank": 131,
+      "score": 57.787,
+      "dims": {
+        "research": 57.839,
+        "teaching": 57.921,
+        "faculty": 57.515,
+        "openness": 57.822,
+        "resources": 57.823
+      }
+    },
+    {
+      "id": "untp4dg",
+      "name": "石河子大学",
+      "province": "新疆",
+      "region": "mainland",
+      "refAnchor": 130,
+      "rank": 132,
+      "score": 57.461,
+      "dims": {
+        "research": 57.482,
+        "teaching": 57.652,
+        "faculty": 57.36,
+        "openness": 57.246,
+        "resources": 57.511
+      }
+    },
+    {
+      "id": "ubiv5qh",
+      "name": "延边大学",
+      "province": "吉林",
+      "region": "mainland",
+      "refAnchor": 131,
+      "rank": 133,
+      "score": 57.123,
+      "dims": {
+        "research": 56.949,
+        "teaching": 57.269,
+        "faculty": 57.275,
+        "openness": 57.117,
+        "resources": 57.033
+      }
+    },
+    {
+      "id": "u1ofmram",
+      "name": "四川农业大学",
+      "province": "四川",
+      "region": "mainland",
+      "refAnchor": 132,
+      "rank": 134,
+      "score": 56.756,
+      "dims": {
+        "research": 56.672,
+        "teaching": 56.716,
+        "faculty": 56.793,
+        "openness": 56.892,
+        "resources": 56.78
+      }
+    },
+    {
+      "id": "us7wfec",
+      "name": "北京师范大学-香港浸会大学联合国际学院",
+      "province": "广东",
+      "kind": "sino-foreign",
+      "region": "mainland",
+      "refAnchor": 133,
+      "rank": 135,
+      "score": 56.431,
+      "dims": {
+        "research": 56.374,
+        "teaching": 56.67,
+        "faculty": 56.402,
+        "openness": 56.349,
+        "resources": 56.306
+      }
+    },
+    {
+      "id": "uydv5cq",
+      "name": "成都理工大学",
+      "province": "四川",
+      "region": "mainland",
+      "refAnchor": 135,
+      "rank": 136,
+      "score": 56.129,
+      "dims": {
+        "research": 56.003,
+        "teaching": 56.099,
+        "faculty": 56.191,
+        "openness": 56.339,
+        "resources": 56.099
+      }
+    },
+    {
+      "id": "uzxkuw6",
+      "name": "重庆邮电大学",
+      "province": "重庆",
+      "region": "mainland",
+      "refAnchor": 136,
+      "rank": 137,
+      "score": 55.775,
+      "dims": {
+        "research": 55.914,
+        "teaching": 55.688,
+        "faculty": 55.633,
+        "openness": 55.838,
+        "resources": 55.765
+      }
+    },
+    {
+      "id": "uf17pfd",
+      "name": "上海海洋大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 134,
+      "rank": 138,
+      "score": 55.442,
+      "dims": {
+        "research": 55.301,
+        "teaching": 55.667,
+        "faculty": 55.507,
+        "openness": 55.218,
+        "resources": 55.534
+      }
+    },
+    {
+      "id": "u13ampw4",
+      "name": "山东科技大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 140,
+      "rank": 139,
+      "score": 55.15,
+      "dims": {
+        "research": 55.159,
+        "teaching": 55.342,
+        "faculty": 55.007,
+        "openness": 54.987,
+        "resources": 55.221
+      }
+    },
+    {
+      "id": "u5ynjpr",
+      "name": "天津师范大学",
+      "province": "天津",
+      "region": "mainland",
+      "refAnchor": 136,
+      "rank": 140,
+      "score": 54.846,
+      "dims": {
+        "research": 54.977,
+        "teaching": 54.774,
+        "faculty": 54.844,
+        "openness": 54.791,
+        "resources": 54.765
+      }
+    },
+    {
+      "id": "ud4p4en",
+      "name": "江苏师范大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 137,
+      "rank": 141,
+      "score": 54.528,
+      "dims": {
+        "research": 54.566,
+        "teaching": 54.616,
+        "faculty": 54.462,
+        "openness": 54.482,
+        "resources": 54.46
+      }
+    },
+    {
+      "id": "ugeyvpv",
+      "name": "温州医科大学",
+      "province": "浙江",
+      "region": "mainland",
+      "refAnchor": 140,
+      "rank": 142,
+      "score": 54.137,
+      "dims": {
+        "research": 54.334,
+        "teaching": 54.222,
+        "faculty": 54.073,
+        "openness": 53.825,
+        "resources": 54.057
+      }
+    },
+    {
+      "id": "u87khou",
+      "name": "西南石油大学",
+      "province": "四川",
+      "region": "mainland",
+      "refAnchor": 142,
+      "rank": 143,
+      "score": 53.851,
+      "dims": {
+        "research": 53.961,
+        "teaching": 53.685,
+        "faculty": 53.927,
+        "openness": 53.909,
+        "resources": 53.718
+      }
+    },
+    {
+      "id": "u1t0ho8f",
+      "name": "重庆医科大学",
+      "province": "重庆",
+      "region": "mainland",
+      "refAnchor": 139,
+      "rank": 144,
+      "score": 53.554,
+      "dims": {
+        "research": 53.342,
+        "teaching": 53.599,
+        "faculty": 53.497,
+        "openness": 53.895,
+        "resources": 53.599
+      }
+    },
+    {
+      "id": "u7dauzc",
+      "name": "中北大学",
+      "province": "山西",
+      "region": "mainland",
+      "refAnchor": 141,
+      "rank": 145,
+      "score": 53.203,
+      "dims": {
+        "research": 53.063,
+        "teaching": 53.212,
+        "faculty": 53.205,
+        "openness": 53.434,
+        "resources": 53.202
+      }
+    },
+    {
+      "id": "uy2vayh",
+      "name": "广州医科大学",
+      "province": "广东",
+      "region": "mainland",
+      "refAnchor": 145,
+      "rank": 146,
+      "score": 52.846,
+      "dims": {
+        "research": 53.008,
+        "teaching": 52.889,
+        "faculty": 52.76,
+        "openness": 52.601,
+        "resources": 52.858
+      }
+    },
+    {
+      "id": "ucpzje5",
+      "name": "长沙理工大学",
+      "province": "湖南",
+      "region": "mainland",
+      "refAnchor": 143,
+      "rank": 147,
+      "score": 52.52,
+      "dims": {
+        "research": 52.446,
+        "teaching": 52.486,
+        "faculty": 52.776,
+        "openness": 52.409,
+        "resources": 52.481
+      }
+    },
+    {
+      "id": "u1u06j9y",
+      "name": "哈尔滨医科大学",
+      "province": "黑龙江",
+      "region": "mainland",
+      "refAnchor": 144,
+      "rank": 148,
+      "score": 52.203,
+      "dims": {
+        "research": 52.031,
+        "teaching": 52.175,
+        "faculty": 52.477,
+        "openness": 52.155,
+        "resources": 52.253
+      }
+    },
+    {
+      "id": "ueowz3n",
+      "name": "南京医科大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 146,
+      "rank": 149,
+      "score": 51.893,
+      "dims": {
+        "research": 51.951,
+        "teaching": 52.03,
+        "faculty": 51.797,
+        "openness": 51.862,
+        "resources": 51.736
+      }
+    },
+    {
+      "id": "u1xsk41y",
+      "name": "北京中医药大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 148,
+      "rank": 150,
+      "score": 51.591,
+      "dims": {
+        "research": 51.657,
+        "teaching": 51.4,
+        "faculty": 51.467,
+        "openness": 51.743,
+        "resources": 51.763
+      }
+    },
+    {
+      "id": "u1mzieaw",
+      "name": "首都师范大学",
+      "province": "北京",
+      "region": "mainland",
+      "refAnchor": 147,
+      "rank": 151,
+      "score": 51.258,
+      "dims": {
+        "research": 51.199,
+        "teaching": 51.348,
+        "faculty": 51.365,
+        "openness": 51.03,
+        "resources": 51.341
+      }
+    },
+    {
+      "id": "u1cxgde0",
+      "name": "西安建筑科技大学",
+      "province": "陕西",
+      "region": "mainland",
+      "refAnchor": 152,
+      "rank": 152,
+      "score": 50.902,
+      "dims": {
+        "research": 50.848,
+        "teaching": 50.957,
+        "faculty": 50.999,
+        "openness": 50.863,
+        "resources": 50.831
+      }
+    },
+    {
+      "id": "u1s1uhpd",
+      "name": "天津工业大学",
+      "province": "天津",
+      "region": "mainland",
+      "refAnchor": 149,
+      "rank": 153,
+      "score": 50.616,
+      "dims": {
+        "research": 50.455,
+        "teaching": 50.468,
+        "faculty": 50.672,
+        "openness": 50.913,
+        "resources": 50.752
+      }
+    },
+    {
+      "id": "u188415a",
+      "name": "中国药科大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 147,
+      "rank": 154,
+      "score": 50.264,
+      "dims": {
+        "research": 50.322,
+        "teaching": 50.44,
+        "faculty": 50.138,
+        "openness": 50.143,
+        "resources": 50.189
+      }
+    },
+    {
+      "id": "u1d3h5ya",
+      "name": "河北医科大学",
+      "province": "河北",
+      "region": "mainland",
+      "refAnchor": 150,
+      "rank": 155,
+      "score": 49.968,
+      "dims": {
+        "research": 50.153,
+        "teaching": 50.145,
+        "faculty": 49.874,
+        "openness": 49.719,
+        "resources": 49.738
+      }
+    },
+    {
+      "id": "umq9kev",
+      "name": "温州肯恩大学",
+      "province": "浙江",
+      "kind": "sino-foreign",
+      "region": "mainland",
+      "refAnchor": 160,
+      "rank": 156,
+      "score": 49.646,
+      "dims": {
+        "research": 49.394,
+        "teaching": 49.862,
+        "faculty": 49.816,
+        "openness": 49.529,
+        "resources": 49.701
+      }
+    },
+    {
+      "id": "u1spx2d2",
+      "name": "华侨大学",
+      "province": "福建",
+      "region": "mainland",
+      "refAnchor": 151,
+      "rank": 157,
+      "score": 49.266,
+      "dims": {
+        "research": 49.508,
+        "teaching": 49.185,
+        "faculty": 49.185,
+        "openness": 49.17,
+        "resources": 49.137
+      }
+    },
+    {
+      "id": "uqycpyc",
+      "name": "武汉科技大学",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 153,
+      "rank": 158,
+      "score": 48.977,
+      "dims": {
+        "research": 49.101,
+        "teaching": 49.072,
+        "faculty": 48.919,
+        "openness": 48.893,
+        "resources": 48.759
+      }
+    },
+    {
+      "id": "uufw7kz",
+      "name": "山东农业大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 154,
+      "rank": 159,
+      "score": 48.673,
+      "dims": {
+        "research": 48.944,
+        "teaching": 48.431,
+        "faculty": 48.593,
+        "openness": 48.748,
+        "resources": 48.541
+      }
+    },
+    {
+      "id": "ucn8cf3",
+      "name": "江西师范大学",
+      "province": "江西",
+      "region": "mainland",
+      "refAnchor": 156,
+      "rank": 160,
+      "score": 48.286,
+      "dims": {
+        "research": 48.427,
+        "teaching": 48.458,
+        "faculty": 48.064,
+        "openness": 48.088,
+        "resources": 48.278
+      }
+    },
+    {
+      "id": "u1q97es6",
+      "name": "上海中医药大学",
+      "province": "上海",
+      "region": "mainland",
+      "refAnchor": 157,
+      "rank": 161,
+      "score": 47.988,
+      "dims": {
+        "research": 48.038,
+        "teaching": 48.081,
+        "faculty": 48.091,
+        "openness": 47.71,
+        "resources": 47.913
+      }
+    },
+    {
+      "id": "unixfcg",
+      "name": "集美大学",
+      "province": "福建",
+      "region": "mainland",
+      "refAnchor": 177,
+      "rank": 162,
+      "score": 47.706,
+      "dims": {
+        "research": 47.354,
+        "teaching": 48.256,
+        "faculty": 48.055,
+        "openness": 47.184,
+        "resources": 47.644
+      }
+    },
+    {
+      "id": "u1kr9kbb",
+      "name": "河南科技大学",
+      "province": "河南",
+      "region": "mainland",
+      "refAnchor": 160,
+      "rank": 163,
+      "score": 47.362,
+      "dims": {
+        "research": 47.244,
+        "teaching": 47.428,
+        "faculty": 47.543,
+        "openness": 47.2,
+        "resources": 47.419
+      }
+    },
+    {
+      "id": "u6f9uah",
+      "name": "黑龙江大学",
+      "province": "黑龙江",
+      "region": "mainland",
+      "refAnchor": 155,
+      "rank": 164,
+      "score": 46.989,
+      "dims": {
+        "research": 46.843,
+        "teaching": 47.088,
+        "faculty": 46.943,
+        "openness": 47.01,
+        "resources": 47.165
+      }
+    },
+    {
+      "id": "u1j85txm",
+      "name": "三峡大学",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 161,
+      "rank": 165,
+      "score": 46.729,
+      "dims": {
+        "research": 46.64,
+        "teaching": 46.891,
+        "faculty": 46.612,
+        "openness": 46.6,
+        "resources": 46.968
+      }
+    },
+    {
+      "id": "u1hv7udy",
+      "name": "常州大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 162,
+      "rank": 166,
+      "score": 46.365,
+      "dims": {
+        "research": 46.561,
+        "teaching": 46.542,
+        "faculty": 46.144,
+        "openness": 46.156,
+        "resources": 46.25
+      }
+    },
+    {
+      "id": "ut61b6m",
+      "name": "安徽医科大学",
+      "province": "安徽",
+      "region": "mainland",
+      "refAnchor": 163,
+      "rank": 167,
+      "score": 46.084,
+      "dims": {
+        "research": 45.878,
+        "teaching": 45.994,
+        "faculty": 46.474,
+        "openness": 46.113,
+        "resources": 46.048
+      }
+    },
+    {
+      "id": "u1e720qd",
+      "name": "山东第一医科大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 158,
+      "rank": 168,
+      "score": 45.696,
+      "dims": {
+        "research": 45.528,
+        "teaching": 45.845,
+        "faculty": 45.836,
+        "openness": 45.675,
+        "resources": 45.622
+      }
+    },
+    {
+      "id": "u1fpt7a3",
+      "name": "南昌航空大学",
+      "province": "江西",
+      "region": "mainland",
+      "refAnchor": 181,
+      "rank": 169,
+      "score": 45.438,
+      "dims": {
+        "research": 45.651,
+        "teaching": 45.273,
+        "faculty": 45.223,
+        "openness": 45.58,
+        "resources": 45.416
+      }
+    },
+    {
+      "id": "uq3dfsc",
+      "name": "中南民族大学",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 171,
+      "rank": 170,
+      "score": 45.079,
+      "dims": {
+        "research": 45.417,
+        "teaching": 44.888,
+        "faculty": 45.078,
+        "openness": 44.911,
+        "resources": 44.896
+      }
+    },
+    {
+      "id": "udc5r38",
+      "name": "华东交通大学",
+      "province": "江西",
+      "region": "mainland",
+      "refAnchor": 182,
+      "rank": 171,
+      "score": 44.786,
+      "dims": {
+        "research": 44.957,
+        "teaching": 44.698,
+        "faculty": 44.683,
+        "openness": 44.457,
+        "resources": 45.103
+      }
+    },
+    {
+      "id": "ufgy7l5",
+      "name": "浙江理工大学",
+      "province": "浙江",
+      "region": "mainland",
+      "refAnchor": 164,
+      "rank": 172,
+      "score": 44.452,
+      "dims": {
+        "research": 44.47,
+        "teaching": 44.541,
+        "faculty": 44.611,
+        "openness": 43.979,
+        "resources": 44.59
+      }
+    },
+    {
+      "id": "u1xlw3tz",
+      "name": "安徽师范大学",
+      "province": "安徽",
+      "region": "mainland",
+      "refAnchor": 159,
+      "rank": 173,
+      "score": 44.094,
+      "dims": {
+        "research": 44.278,
+        "teaching": 44.196,
+        "faculty": 43.947,
+        "openness": 43.806,
+        "resources": 44.105
+      }
+    },
+    {
+      "id": "uohjqvn",
+      "name": "烟台大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 179,
+      "rank": 174,
+      "score": 43.799,
+      "dims": {
+        "research": 43.778,
+        "teaching": 43.84,
+        "faculty": 43.728,
+        "openness": 43.596,
+        "resources": 44.109
+      }
+    },
+    {
+      "id": "u1cr9p44",
+      "name": "河南农业大学",
+      "province": "河南",
+      "region": "mainland",
+      "refAnchor": 169,
+      "rank": 175,
+      "score": 43.425,
+      "dims": {
+        "research": 43.19,
+        "teaching": 43.534,
+        "faculty": 43.386,
+        "openness": 43.724,
+        "resources": 43.439
+      }
+    },
+    {
+      "id": "u9obiiz",
+      "name": "天津科技大学",
+      "province": "天津",
+      "region": "mainland",
+      "refAnchor": 167,
+      "rank": 176,
+      "score": 43.127,
+      "dims": {
+        "research": 43.27,
+        "teaching": 43.027,
+        "faculty": 43.116,
+        "openness": 42.969,
+        "resources": 43.193
+      }
+    },
+    {
+      "id": "u193a7mv",
+      "name": "沈阳农业大学",
+      "province": "辽宁",
+      "region": "mainland",
+      "refAnchor": 174,
+      "rank": 177,
+      "score": 42.815,
+      "dims": {
+        "research": 42.794,
+        "teaching": 42.539,
+        "faculty": 42.993,
+        "openness": 43.125,
+        "resources": 42.683
+      }
+    },
+    {
+      "id": "u1ou4pbn",
+      "name": "西南科技大学",
+      "province": "四川",
+      "region": "mainland",
+      "refAnchor": 172,
+      "rank": 178,
+      "score": 42.491,
+      "dims": {
+        "research": 42.462,
+        "teaching": 42.33,
+        "faculty": 42.55,
+        "openness": 42.537,
+        "resources": 42.664
+      }
+    },
+    {
+      "id": "uf2nign",
+      "name": "兰州理工大学",
+      "province": "甘肃",
+      "region": "mainland",
+      "refAnchor": 168,
+      "rank": 179,
+      "score": 42.125,
+      "dims": {
+        "research": 42.408,
+        "teaching": 41.888,
+        "faculty": 42.037,
+        "openness": 41.885,
+        "resources": 42.331
+      }
+    },
+    {
+      "id": "u13vh78u",
+      "name": "青岛科技大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 170,
+      "rank": 180,
+      "score": 41.821,
+      "dims": {
+        "research": 42.229,
+        "teaching": 41.526,
+        "faculty": 41.772,
+        "openness": 41.769,
+        "resources": 41.598
+      }
+    },
+    {
+      "id": "u9eva4d",
+      "name": "西安理工大学",
+      "province": "陕西",
+      "region": "mainland",
+      "refAnchor": 166,
+      "rank": 181,
+      "score": 41.495,
+      "dims": {
+        "research": 41.778,
+        "teaching": 41.408,
+        "faculty": 41.431,
+        "openness": 41.128,
+        "resources": 41.577
+      }
+    },
+    {
+      "id": "uau24tz",
+      "name": "曲阜师范大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 188,
+      "rank": 182,
+      "score": 41.213,
+      "dims": {
+        "research": 41.042,
+        "teaching": 41.406,
+        "faculty": 41.006,
+        "openness": 41.612,
+        "resources": 41.093
+      }
+    },
+    {
+      "id": "ufvda4a",
+      "name": "吉林农业大学",
+      "province": "吉林",
+      "region": "mainland",
+      "refAnchor": 173,
+      "rank": 183,
+      "score": 40.856,
+      "dims": {
+        "research": 41.27,
+        "teaching": 40.808,
+        "faculty": 40.675,
+        "openness": 40.433,
+        "resources": 40.845
+      }
+    },
+    {
+      "id": "u1dpdvi9",
+      "name": "南华大学",
+      "province": "湖南",
+      "region": "mainland",
+      "refAnchor": 198,
+      "rank": 184,
+      "score": 40.522,
+      "dims": {
+        "research": 40.3,
+        "teaching": 40.361,
+        "faculty": 40.783,
+        "openness": 40.218,
+        "resources": 41.195
+      }
+    },
+    {
+      "id": "u1athm7c",
+      "name": "兰州交通大学",
+      "province": "甘肃",
+      "region": "mainland",
+      "refAnchor": 184,
+      "rank": 185,
+      "score": 40.17,
+      "dims": {
+        "research": 40.426,
+        "teaching": 39.913,
+        "faculty": 40.2,
+        "openness": 40.243,
+        "resources": 39.934
+      }
+    },
+    {
+      "id": "u1t1avx3",
+      "name": "辽宁师范大学",
+      "province": "辽宁",
+      "region": "mainland",
+      "refAnchor": 187,
+      "rank": 186,
+      "score": 39.885,
+      "dims": {
+        "research": 40.143,
+        "teaching": 39.461,
+        "faculty": 39.457,
+        "openness": 40.47,
+        "resources": 39.979
+      }
+    },
+    {
+      "id": "uwj53lf",
+      "name": "湖北大学",
+      "province": "湖北",
+      "region": "mainland",
+      "refAnchor": 176,
+      "rank": 187,
+      "score": 39.563,
+      "dims": {
+        "research": 39.728,
+        "teaching": 39.613,
+        "faculty": 39.566,
+        "openness": 39.239,
+        "resources": 39.521
+      }
+    },
+    {
+      "id": "ub9cfo1",
+      "name": "沈阳药科大学",
+      "province": "辽宁",
+      "region": "mainland",
+      "refAnchor": 175,
+      "rank": 188,
+      "score": 39.2,
+      "dims": {
+        "research": 38.916,
+        "teaching": 38.941,
+        "faculty": 39.485,
+        "openness": 39.632,
+        "resources": 39.273
+      }
+    },
+    {
+      "id": "umo5eot",
+      "name": "江西财经大学",
+      "province": "江西",
+      "region": "mainland",
+      "refAnchor": 183,
+      "rank": 189,
+      "score": 38.914,
+      "dims": {
+        "research": 39.032,
+        "teaching": 39.337,
+        "faculty": 38.843,
+        "openness": 38.275,
+        "resources": 38.847
+      }
+    },
+    {
+      "id": "ufjot7m",
+      "name": "大连工业大学",
+      "province": "辽宁",
+      "region": "mainland",
+      "refAnchor": 200,
+      "rank": 190,
+      "score": 38.565,
+      "dims": {
+        "research": 35.807,
+        "teaching": 37.304,
+        "faculty": 44.541,
+        "openness": 36.317,
+        "resources": 40.094
+      }
+    },
+    {
+      "id": "u1gdz455",
+      "name": "安徽工业大学",
+      "province": "安徽",
+      "region": "mainland",
+      "refAnchor": 193,
+      "rank": 191,
+      "score": 38.289,
+      "dims": {
+        "research": 38.183,
+        "teaching": 38.589,
+        "faculty": 38.15,
+        "openness": 38.039,
+        "resources": 38.515
+      }
+    },
+    {
+      "id": "uglth1n",
+      "name": "济南大学",
+      "province": "山东",
+      "region": "mainland",
+      "refAnchor": 178,
+      "rank": 192,
+      "score": 37.889,
+      "dims": {
+        "research": 37.996,
+        "teaching": 38.224,
+        "faculty": 37.605,
+        "openness": 37.675,
+        "resources": 37.8
+      }
+    },
+    {
+      "id": "upik24d",
+      "name": "南京审计大学",
+      "province": "江苏",
+      "region": "mainland",
+      "refAnchor": 190,
+      "rank": 193,
+      "score": 37.595,
+      "dims": {
+        "research": 38.187,
+        "teaching": 38.052,
+        "faculty": 36.898,
+        "openness": 37.449,
+        "resources": 36.854
+      }
+    },
+    {
+      "id": "u9ram31",
+      "name": "东北石油大学",
+      "province": "黑龙江",
+      "region": "mainland",
+      "refAnchor": 186,
+      "rank": 194,
+      "score": 37.31,
+      "dims": {
+        "research": 37.919,
+        "teaching": 36.772,
+        "faculty": 37.576,
+        "openness": 36.49,
+        "resources": 37.495
+      }
+    },
+    {
+      "id": "ueizztl",
+      "name": "重庆交通大学",
+      "province": "重庆",
+      "region": "mainland",
+      "refAnchor": 183,
+      "rank": 195,
+      "score": 36.968,
+      "dims": {
+        "research": 36.897,
+        "teaching": 36.918,
+        "faculty": 36.852,
+        "openness": 37.184,
+        "resources": 37.108
+      }
+    },
+    {
+      "id": "utosrab",
+      "name": "桂林电子科技大学",
+      "province": "广西",
+      "region": "mainland",
+      "refAnchor": 185,
+      "rank": 196,
+      "score": 36.593,
+      "dims": {
+        "research": 36.592,
+        "teaching": 36.271,
+        "faculty": 36.433,
+        "openness": 37.216,
+        "resources": 36.617
+      }
+    },
+    {
+      "id": "u1358mu5",
+      "name": "西安科技大学",
+      "province": "陕西",
+      "region": "mainland",
+      "refAnchor": 191,
+      "rank": 197,
+      "score": 36.338,
+      "dims": {
+        "research": 36.77,
+        "teaching": 35.462,
+        "faculty": 36.672,
+        "openness": 35.955,
+        "resources": 36.811
+      }
+    },
+    {
+      "id": "ughii1c",
+      "name": "山西医科大学",
+      "province": "山西",
+      "region": "mainland",
+      "refAnchor": 195,
+      "rank": 198,
+      "score": 36.013,
+      "dims": {
+        "research": 35.534,
+        "teaching": 36.085,
+        "faculty": 35.522,
+        "openness": 36.186,
+        "resources": 37.362
+      }
+    },
+    {
+      "id": "u10ry0v7",
+      "name": "河南理工大学",
+      "province": "河南",
+      "region": "mainland",
+      "refAnchor": 190,
+      "rank": 199,
+      "score": 35.641,
+      "dims": {
+        "research": 35.704,
+        "teaching": 35.755,
+        "faculty": 35.599,
+        "openness": 35.031,
+        "resources": 36.093
+      }
+    },
+    {
+      "id": "uff1r35",
+      "name": "云南师范大学",
+      "province": "云南",
+      "region": "mainland",
+      "refAnchor": 189,
+      "rank": 200,
+      "score": 35.321,
+      "dims": {
+        "research": 35.629,
+        "teaching": 35.656,
+        "faculty": 35.387,
+        "openness": 34.5,
+        "resources": 35.023
+      }
+    }
+  ]
+}
